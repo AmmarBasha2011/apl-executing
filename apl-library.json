@@ -1,0 +1,20 @@
+{
+  "name": "executing",
+  "package": "executing",
+  "version": "1.0.0",
+  "title": "مكتبة executing للغة APL",
+  "description": "مكتبة executing للغة APL. كلمات عربية للغة APL تلف حزمة executing.",
+  "entry": "executing_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "executing"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "executing"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-executing"
+}
